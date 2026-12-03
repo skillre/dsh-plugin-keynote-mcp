@@ -1,0 +1,25 @@
+# @skillre/dsh-plugin-keynote-mcp bundle patch.
+#
+# The bundle itself ships no business plugin: it is a composition-only bundle
+# whose whole job is one MCP server row. The row id is the catalog row id, and
+# it loads this package, so the plugin manager can attribute, disable and
+# remove the bundle as a unit.
+#
+# Keynote serves its MCP endpoint itself, over loopback HTTP. `failOnStartupError`
+# is false on purpose: Keynote being closed must never abort the harness start.
+# The client keeps retrying, so the tools appear as soon as Keynote is running.
+- insert:
+    - id: skillre-keynote-mcp
+      name: '@skillre/dsh-plugin-keynote-mcp'
+
+    - id: skillre-keynote-mcp-server
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: keynote
+        transport: streamable-http
+        url: http://127.0.0.1:8866/mcp
+        # The keynote-mcp server sends ~36 KB of instructions; the 32,768-byte
+        # default would reject the connection.
+        maxInstructionBytes: 131072
+        # Keynote closed must not abort the harness start.
+        failOnStartupError: false

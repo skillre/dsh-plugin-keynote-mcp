@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "fleetOwner": "skillre",
+  "slug": "keynote-mcp",
+  "templateVersion": "1.0.0",
+  "templateDigest": "sha256:e7197b12580923c2fad309ce010e296a7b2a03ec5fa2d20fa247dbbf50916653",
+  "policyVersion": "1.0.0",
+  "policyDigest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "createdAt": "2026-12-03",
+  "createdWithDsh": "0.2.2-rc.5"
+}

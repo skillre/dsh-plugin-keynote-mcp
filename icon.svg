@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Keynote presentation">
+  <defs>
+    <linearGradient id="kn-slide-face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f9cf63" />
+      <stop offset="1" stop-color="#e9a12b" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="5" width="28" height="19" rx="3.2" fill="url(#kn-slide-face)" />
+  <path d="M9 11.4h12.5M9 15h18M9 18.6h9" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" />
+  <path d="M18 24.2v3.6" stroke="#b8801c" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M12.6 31.4h10.8" stroke="#b8801c" stroke-width="2.2" stroke-linecap="round" />
+</svg>
