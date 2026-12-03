@@ -1,6 +1,6 @@
 {
   "name": "@skillre/dsh-plugin-keynote-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Connects DSH to the Keynote MCP server so the agent can read and edit the open presentation.",
   "icon": "./icon.svg",
   "type": "module",
